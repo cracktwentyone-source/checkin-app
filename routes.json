@@ -3,8 +3,8 @@
   "ref": "00-001",
   "name": "国道1号",
   "file": "routes/r00_001.geojson",
-  "size_kb": 1393,
-  "hash": "4040fe1ba806",
+  "size_kb": 1402,
+  "hash": "047d87cdc225",
   "km": 764.6,
   "prefs": [
    "東京都",
@@ -22,8 +22,8 @@
   "ref": "00-002",
   "name": "国道2号",
   "file": "routes/r00_002.geojson",
-  "size_kb": 1213,
-  "hash": "cb08676e4e71",
+  "size_kb": 1222,
+  "hash": "9059431fadc1",
   "km": 690.4,
   "prefs": [
    "大阪府",
@@ -38,8 +38,8 @@
   "ref": "00-003",
   "name": "国道3号",
   "file": "routes/r00_003.geojson",
-  "size_kb": 819,
-  "hash": "74d57d68eb8b",
+  "size_kb": 824,
+  "hash": "3d173ffefc6c",
   "km": 521.8,
   "prefs": [
    "福岡県",
@@ -52,8 +52,8 @@
   "ref": "00-004",
   "name": "国道4号",
   "file": "routes/r00_004.geojson",
-  "size_kb": 1536,
-  "hash": "a0c67fa6f412",
+  "size_kb": 1544,
+  "hash": "0c802a61661c",
   "km": 838.7,
   "prefs": [
    "青森県",
@@ -71,8 +71,8 @@
   "ref": "00-005",
   "name": "国道5号",
   "file": "routes/r00_005.geojson",
-  "size_kb": 325,
-  "hash": "36943c08ef45",
+  "size_kb": 327,
+  "hash": "09bfb8da1a9f",
   "km": 301.0,
   "prefs": [
    "北海道"
@@ -82,8 +82,8 @@
   "ref": "00-006",
   "name": "国道6号",
   "file": "routes/r00_006.geojson",
-  "size_kb": 765,
-  "hash": "f26de7f05d3b",
+  "size_kb": 770,
+  "hash": "652791ac46d6",
   "prefs": [
    "宮城県",
    "福島県",
@@ -97,8 +97,8 @@
   "ref": "00-007",
   "name": "国道7号",
   "file": "routes/r00_007.geojson",
-  "size_kb": 886,
-  "hash": "d898a458d30e",
+  "size_kb": 891,
+  "hash": "1008e4d1b00f",
   "km": 585.9,
   "prefs": [
    "青森県",
@@ -111,8 +111,8 @@
   "ref": "00-008",
   "name": "国道8号",
   "file": "routes/r00_008.geojson",
-  "size_kb": 1126,
-  "hash": "5270a738fdb5",
+  "size_kb": 1137,
+  "hash": "12c5ec8ae3cf",
   "km": 569.9,
   "prefs": [
    "新潟県",
@@ -127,8 +127,8 @@
   "ref": "00-009",
   "name": "国道9号",
   "file": "routes/r00_009.geojson",
-  "size_kb": 1139,
-  "hash": "7342b5c82788",
+  "size_kb": 1149,
+  "hash": "3977263f9de6",
   "prefs": [
    "京都府",
    "兵庫県",
@@ -141,8 +141,8 @@
   "ref": "00-010",
   "name": "国道10号",
   "file": "routes/r00_010.geojson",
-  "size_kb": 897,
-  "hash": "73704cbae84c",
+  "size_kb": 902,
+  "hash": "f0120ca769c7",
   "prefs": [
    "福岡県",
    "大分県",
@@ -154,8 +154,8 @@
   "ref": "00-011",
   "name": "国道11号",
   "file": "routes/r00_011.geojson",
-  "size_kb": 507,
-  "hash": "88be34fabe38",
+  "size_kb": 511,
+  "hash": "7640860d9ff5",
   "prefs": [
    "徳島県",
    "香川県",
@@ -166,8 +166,8 @@
   "ref": "00-012",
   "name": "国道12号",
   "file": "routes/r00_012.geojson",
-  "size_kb": 181,
-  "hash": "e06f726cd21b",
+  "size_kb": 182,
+  "hash": "0d90dfcabc39",
   "prefs": [
    "北海道"
   ]
@@ -176,8 +176,8 @@
   "ref": "00-013",
   "name": "国道13号",
   "file": "routes/r00_013.geojson",
-  "size_kb": 674,
-  "hash": "a2baf5eba360",
+  "size_kb": 678,
+  "hash": "5f6c5d19c3f2",
   "km": 395.3,
   "prefs": [
    "秋田県",
@@ -190,7 +190,7 @@
   "name": "国道14号",
   "file": "routes/r00_014.geojson",
   "size_kb": 108,
-  "hash": "4e99c4da4f94",
+  "hash": "c1aba7da9beb",
   "prefs": [
    "千葉県",
    "東京都",
@@ -201,8 +201,8 @@
   "ref": "00-015",
   "name": "国道15号",
   "file": "routes/r00_015.geojson",
-  "size_kb": 89,
-  "hash": "d0e443a25528",
+  "size_kb": 90,
+  "hash": "ab4674d8c091",
   "prefs": [
    "東京都",
    "神奈川県",
@@ -213,8 +213,8 @@
   "ref": "00-016",
   "name": "国道16号",
   "file": "routes/r00_016.geojson",
-  "size_kb": 638,
-  "hash": "644172cde9fd",
+  "size_kb": 640,
+  "hash": "c629dfba17e6",
   "prefs": [
    "埼玉県",
    "千葉県",
@@ -227,8 +227,8 @@
   "ref": "00-017",
   "name": "国道17号",
   "file": "routes/r00_017.geojson",
-  "size_kb": 856,
-  "hash": "3485f2a08012",
+  "size_kb": 863,
+  "hash": "6dfb0e8b6dcf",
   "prefs": [
    "群馬県",
    "埼玉県",
@@ -241,8 +241,8 @@
   "ref": "00-018",
   "name": "国道18号",
   "file": "routes/r00_018.geojson",
-  "size_kb": 414,
-  "hash": "d1742799ebc5",
+  "size_kb": 416,
+  "hash": "45f4071ac7be",
   "prefs": [
    "群馬県",
    "新潟県",
@@ -253,8 +253,8 @@
   "ref": "00-019",
   "name": "国道19号",
   "file": "routes/r00_019.geojson",
-  "size_kb": 477,
-  "hash": "af518fcb3484",
+  "size_kb": 481,
+  "hash": "da9da3eb693b",
   "prefs": [
    "長野県",
    "岐阜県",
@@ -265,8 +265,8 @@
   "ref": "00-020",
   "name": "国道20号",
   "file": "routes/r00_020.geojson",
-  "size_kb": 498,
-  "hash": "dc95d05768fb",
+  "size_kb": 501,
+  "hash": "ca32f900b1f0",
   "prefs": [
    "東京都",
    "神奈川県",
@@ -279,8 +279,8 @@
   "ref": "00-021",
   "name": "国道21号",
   "file": "routes/r00_021.geojson",
-  "size_kb": 226,
-  "hash": "de0bcc41ffe1",
+  "size_kb": 229,
+  "hash": "770fbe897c7e",
   "prefs": [
    "岐阜県",
    "滋賀県"
@@ -290,8 +290,8 @@
   "ref": "00-022",
   "name": "国道22号",
   "file": "routes/r00_022.geojson",
-  "size_kb": 87,
-  "hash": "5fcf3dce3cb5",
+  "size_kb": 88,
+  "hash": "6e9e1eb7c514",
   "prefs": [
    "岐阜県",
    "愛知県"
@@ -301,8 +301,8 @@
   "ref": "00-023",
   "name": "国道23号",
   "file": "routes/r00_023.geojson",
-  "size_kb": 449,
-  "hash": "6b7858286b2a",
+  "size_kb": 452,
+  "hash": "a4449c88f00e",
   "prefs": [
    "愛知県",
    "三重県"
@@ -312,8 +312,8 @@
   "ref": "00-024",
   "name": "国道24号",
   "file": "routes/r00_024.geojson",
-  "size_kb": 423,
-  "hash": "6e43b531e814",
+  "size_kb": 427,
+  "hash": "dfe21991f45e",
   "prefs": [
    "京都府",
    "奈良県",
@@ -324,8 +324,8 @@
   "ref": "00-025",
   "name": "国道25号",
   "file": "routes/r00_025.geojson",
-  "size_kb": 330,
-  "hash": "39c3c032c31a",
+  "size_kb": 333,
+  "hash": "1e2641455ec6",
   "prefs": [
    "三重県",
    "大阪府",
@@ -336,8 +336,8 @@
   "ref": "00-026",
   "name": "国道26号",
   "file": "routes/r00_026.geojson",
-  "size_kb": 193,
-  "hash": "a6fbe6115019",
+  "size_kb": 196,
+  "hash": "c48bb8dadfcc",
   "prefs": [
    "大阪府",
    "和歌山県"
@@ -347,8 +347,8 @@
   "ref": "00-027",
   "name": "国道27号",
   "file": "routes/r00_027.geojson",
-  "size_kb": 222,
-  "hash": "bd45cbb47bf9",
+  "size_kb": 224,
+  "hash": "70dee9cf6d14",
   "prefs": [
    "福井県",
    "京都府"
@@ -358,8 +358,8 @@
   "ref": "00-028",
   "name": "国道28号",
   "file": "routes/r00_028.geojson",
-  "size_kb": 181,
-  "hash": "ae2fab86e58b",
+  "size_kb": 183,
+  "hash": "bc1db4b7e5e3",
   "prefs": [
    "兵庫県",
    "徳島県"
@@ -369,8 +369,8 @@
   "ref": "00-029",
   "name": "国道29号",
   "file": "routes/r00_029.geojson",
-  "size_kb": 192,
-  "hash": "185d8a4e5bed",
+  "size_kb": 193,
+  "hash": "79d3dda07252",
   "prefs": [
    "兵庫県",
    "鳥取県"
@@ -381,7 +381,7 @@
   "name": "国道30号",
   "file": "routes/r00_030.geojson",
   "size_kb": 69,
-  "hash": "52883a7ad64c",
+  "hash": "3c34d1329c95",
   "prefs": [
    "岡山県",
    "香川県"
@@ -391,8 +391,8 @@
   "ref": "00-031",
   "name": "国道31号",
   "file": "routes/r00_031.geojson",
-  "size_kb": 39,
-  "hash": "b8ae47cff37b",
+  "size_kb": 40,
+  "hash": "fc119c9db45b",
   "prefs": [
    "広島県"
   ]
@@ -401,8 +401,8 @@
   "ref": "00-032",
   "name": "国道32号",
   "file": "routes/r00_032.geojson",
-  "size_kb": 264,
-  "hash": "90054d29917e",
+  "size_kb": 266,
+  "hash": "341fffa28ebc",
   "prefs": [
    "徳島県",
    "香川県",
@@ -413,8 +413,8 @@
   "ref": "00-033",
   "name": "国道33号",
   "file": "routes/r00_033.geojson",
-  "size_kb": 223,
-  "hash": "dc8be8c4f2fc",
+  "size_kb": 225,
+  "hash": "f6992296893c",
   "prefs": [
    "愛媛県",
    "高知県"
@@ -424,8 +424,8 @@
   "ref": "00-034",
   "name": "国道34号",
   "file": "routes/r00_034.geojson",
-  "size_kb": 292,
-  "hash": "fc38947e52b1",
+  "size_kb": 294,
+  "hash": "8e3a78c9b45c",
   "prefs": [
    "佐賀県",
    "長崎県"
@@ -435,8 +435,8 @@
   "ref": "00-035",
   "name": "国道35号",
   "file": "routes/r00_035.geojson",
-  "size_kb": 68,
-  "hash": "0bbc68d9ed8a",
+  "size_kb": 69,
+  "hash": "4dbedc0e5a2c",
   "prefs": [
    "佐賀県",
    "長崎県"
@@ -446,8 +446,8 @@
   "ref": "00-036",
   "name": "国道36号",
   "file": "routes/r00_036.geojson",
-  "size_kb": 175,
-  "hash": "713a395cf4b9",
+  "size_kb": 176,
+  "hash": "587c8c539ffa",
   "prefs": [
    "北海道"
   ]
@@ -456,8 +456,8 @@
   "ref": "00-037",
   "name": "国道37号",
   "file": "routes/r00_037.geojson",
-  "size_kb": 103,
-  "hash": "ed7d76a75944",
+  "size_kb": 104,
+  "hash": "a8937cb9cb5f",
   "prefs": [
    "北海道"
   ]
@@ -466,8 +466,8 @@
   "ref": "00-038",
   "name": "国道38号",
   "file": "routes/r00_038.geojson",
-  "size_kb": 321,
-  "hash": "34a92c601b2b",
+  "size_kb": 322,
+  "hash": "be3fde9e03c2",
   "prefs": [
    "北海道"
   ]
@@ -476,8 +476,8 @@
   "ref": "00-039",
   "name": "国道39号",
   "file": "routes/r00_039.geojson",
-  "size_kb": 200,
-  "hash": "b38ef3693dab",
+  "size_kb": 202,
+  "hash": "22cae5558af2",
   "prefs": [
    "北海道"
   ]
@@ -486,8 +486,8 @@
   "ref": "00-040",
   "name": "国道40号",
   "file": "routes/r00_040.geojson",
-  "size_kb": 249,
-  "hash": "5a9a96ba7ee8",
+  "size_kb": 251,
+  "hash": "2cda14c1f04a",
   "prefs": [
    "北海道"
   ]
@@ -496,8 +496,8 @@
   "ref": "00-041",
   "name": "国道41号",
   "file": "routes/r00_041.geojson",
-  "size_kb": 424,
-  "hash": "4bc430e7bd48",
+  "size_kb": 428,
+  "hash": "24e3202a1dad",
   "prefs": [
    "富山県",
    "岐阜県",
@@ -508,8 +508,8 @@
   "ref": "00-042",
   "name": "国道42号",
   "file": "routes/r00_042.geojson",
-  "size_kb": 840,
-  "hash": "045292785eff",
+  "size_kb": 847,
+  "hash": "5cd140dbe1d4",
   "prefs": [
    "静岡県",
    "愛知県",
@@ -522,7 +522,7 @@
   "name": "国道43号",
   "file": "routes/r00_043.geojson",
   "size_kb": 90,
-  "hash": "99fc70bf3869",
+  "hash": "cd9ffd6c31e4",
   "prefs": [
    "大阪府",
    "兵庫県"
@@ -532,8 +532,8 @@
   "ref": "00-044",
   "name": "国道44号",
   "file": "routes/r00_044.geojson",
-  "size_kb": 144,
-  "hash": "3fbd1e58dd9a",
+  "size_kb": 145,
+  "hash": "598da0e8aa8c",
   "prefs": [
    "北海道"
   ]
@@ -542,8 +542,8 @@
   "ref": "00-045",
   "name": "国道45号",
   "file": "routes/r00_045.geojson",
-  "size_kb": 970,
-  "hash": "4aa83f22251c",
+  "size_kb": 976,
+  "hash": "558c0c7c7643",
   "prefs": [
    "青森県",
    "岩手県",
@@ -554,8 +554,8 @@
   "ref": "00-046",
   "name": "国道46号",
   "file": "routes/r00_046.geojson",
-  "size_kb": 207,
-  "hash": "77c5c4b6d07d",
+  "size_kb": 209,
+  "hash": "a18a26c6b9c9",
   "prefs": [
    "岩手県",
    "秋田県"
@@ -565,8 +565,8 @@
   "ref": "00-047",
   "name": "国道47号",
   "file": "routes/r00_047.geojson",
-  "size_kb": 311,
-  "hash": "71543cc180a7",
+  "size_kb": 313,
+  "hash": "aa828048aa5c",
   "prefs": [
    "宮城県",
    "山形県"
@@ -576,8 +576,8 @@
   "ref": "00-048",
   "name": "国道48号",
   "file": "routes/r00_048.geojson",
-  "size_kb": 146,
-  "hash": "6c562ced0315",
+  "size_kb": 147,
+  "hash": "dd822da56485",
   "prefs": [
    "宮城県",
    "山形県"
@@ -587,8 +587,8 @@
   "ref": "00-049",
   "name": "国道49号",
   "file": "routes/r00_049.geojson",
-  "size_kb": 418,
-  "hash": "8da5c30225b1",
+  "size_kb": 422,
+  "hash": "3a4b0a3b3a59",
   "prefs": [
    "福島県",
    "新潟県"
@@ -598,8 +598,8 @@
   "ref": "00-050",
   "name": "国道50号",
   "file": "routes/r00_050.geojson",
-  "size_kb": 288,
-  "hash": "fc19b150ce03",
+  "size_kb": 289,
+  "hash": "e27d61b20ef0",
   "prefs": [
    "茨城県",
    "栃木県",
@@ -610,8 +610,8 @@
   "ref": "00-051",
   "name": "国道51号",
   "file": "routes/r00_051.geojson",
-  "size_kb": 255,
-  "hash": "a3469a0e718c",
+  "size_kb": 257,
+  "hash": "4229400fcbab",
   "prefs": [
    "茨城県",
    "千葉県"
@@ -621,8 +621,8 @@
   "ref": "00-052",
   "name": "国道52号",
   "file": "routes/r00_052.geojson",
-  "size_kb": 169,
-  "hash": "89da9d279907",
+  "size_kb": 172,
+  "hash": "c8bb665fbed0",
   "prefs": [
    "山梨県",
    "静岡県"
@@ -632,8 +632,8 @@
   "ref": "00-053",
   "name": "国道53号",
   "file": "routes/r00_053.geojson",
-  "size_kb": 260,
-  "hash": "d3d18a471e4d",
+  "size_kb": 262,
+  "hash": "4cfcdf29a2f2",
   "prefs": [
    "鳥取県",
    "岡山県"
@@ -643,8 +643,8 @@
   "ref": "00-054",
   "name": "国道54号",
   "file": "routes/r00_054.geojson",
-  "size_kb": 310,
-  "hash": "7857f39f0f9a",
+  "size_kb": 314,
+  "hash": "d3feb65f6ddf",
   "prefs": [
    "島根県",
    "広島県"
@@ -654,8 +654,8 @@
   "ref": "00-055",
   "name": "国道55号",
   "file": "routes/r00_055.geojson",
-  "size_kb": 390,
-  "hash": "1dc0901c821b",
+  "size_kb": 393,
+  "hash": "dbff51e296f4",
   "prefs": [
    "徳島県",
    "高知県"
@@ -665,8 +665,8 @@
   "ref": "00-056",
   "name": "国道56号",
   "file": "routes/r00_056.geojson",
-  "size_kb": 603,
-  "hash": "f7d7d1afb111",
+  "size_kb": 609,
+  "hash": "a64688a0c970",
   "prefs": [
    "愛媛県",
    "高知県"
@@ -676,8 +676,8 @@
   "ref": "00-057",
   "name": "国道57号",
   "file": "routes/r00_057.geojson",
-  "size_kb": 500,
-  "hash": "e721c22cfd0e",
+  "size_kb": 504,
+  "hash": "d81488641367",
   "prefs": [
    "長崎県",
    "熊本県",
@@ -688,8 +688,8 @@
   "ref": "00-058",
   "name": "国道58号",
   "file": "routes/r00_058.geojson",
-  "size_kb": 529,
-  "hash": "32267a6d06b7",
+  "size_kb": 531,
+  "hash": "a9f531781052",
   "prefs": [
    "鹿児島県",
    "沖縄県"

@@ -662,18 +662,22 @@ async function addRoute(gj, label, file, opt = {}) {
     layout: { visibility: app.showAreas ? 'visible' : 'none' }, paint: { 'line-color': '#616161', 'line-width': 0.8 } }, before);
   map.addLayer({ id: src + '-sel', type: 'line', source: src, filter: ['==', ['get', 'kind'], 'area'],
     paint: { 'line-color': '#ffb300', 'line-width': ['case', ['boolean', ['feature-state', 'sel'], false], 3.5, 0] } }, before);
-  // 路線の線:単独区間はやわらかい赤、重用区間(自分より番号の小さい路線と重なる区間)はやわらかい紫、海上区間は青
+  // 路線の線:単独区間はやわらかい赤、重用区間(自分より番号の小さい路線と重なる区間)はやわらかい紫、海上区間は青、
+  // トンネル・スノーシェッドは茶色(重用区間でも茶色を優先)
   const isLine = ['==', ['get', 'kind'], 'line'];
   const isSea = ['==', ['get', 'sea'], 'yes'];
+  const isTun = ['==', ['get', 'tunnel'], 'yes'];
   const hasDup = ['>', ['length', ['coalesce', ['get', 'dup_refs'], '']], 0];
-  const isDup = ['all', isLine, hasDup, ['!', isSea]];
+  const isDup = ['all', isLine, hasDup, ['!', isSea], ['!', isTun]];
   map.addLayer({ id: src + '-line', type: 'line', source: src,
-    filter: ['all', isLine, ['!', hasDup], ['!', isSea]],
+    filter: ['all', isLine, ['!', hasDup], ['!', isSea], ['!', isTun]],
     layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#e57373', 'line-width': 3 } }, before);
   map.addLayer({ id: src + '-dup', type: 'line', source: src, filter: isDup,
     layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#9c6ade', 'line-width': 4 } }, before);
   map.addLayer({ id: src + '-sea', type: 'line', source: src, filter: ['all', isLine, isSea],
     layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#3d8fd6', 'line-width': 3.5 } }, before);
+  map.addLayer({ id: src + '-tun', type: 'line', source: src, filter: ['all', isLine, isTun, ['!', isSea]],
+    layout: { 'line-cap': 'butt', 'line-join': 'round' }, paint: { 'line-color': '#8d6e4a', 'line-width': 3.5 } }, before);
   // 一方通行(高速道路を除く):線の上に進む向きの矢印を並べる。地図を寄せたときだけ
   addArrowImage();
   map.addLayer({ id: src + '-ow', type: 'symbol', source: src, minzoom: 11, filter: ['all', isLine, ['==', ['get', 'oneway'], 'yes'], ['!', isSea]],
@@ -710,13 +714,13 @@ function applyRouteVis(r) {
   const v = x => (x ? 'visible' : 'none');
   if (map.getLayer(r.src + '-area')) map.setLayoutProperty(r.src + '-area', 'visibility', v(on));
   if (map.getLayer(r.src + '-area-line')) map.setLayoutProperty(r.src + '-area-line', 'visibility', v(on && app.showAreas));
-  for (const k of ['-sel', '-line', '-dup', '-sea', '-ow', '-st']) if (map.getLayer(r.src + k)) map.setLayoutProperty(r.src + k, 'visibility', v(on));
+  for (const k of ['-sel', '-line', '-dup', '-sea', '-tun', '-ow', '-st']) if (map.getLayer(r.src + k)) map.setLayoutProperty(r.src + k, 'visibility', v(on));
   for (const id in (r.labels || {})) r.labels[id].el.style.display = on ? '' : 'none';
 }
 function dropRoute(r) {
   if (sel && sel.ref === r.ref) { sel = null; updateBadge(); }
   for (const id in (r.labels || {})) r.labels[id].marker.remove();
-  for (const id of [r.src + '-area', r.src + '-area-line', r.src + '-sel', r.src + '-line', r.src + '-dup', r.src + '-sea', r.src + '-ow', r.src + '-st']) if (map.getLayer(id)) map.removeLayer(id);
+  for (const id of [r.src + '-area', r.src + '-area-line', r.src + '-sel', r.src + '-line', r.src + '-dup', r.src + '-sea', r.src + '-tun', r.src + '-ow', r.src + '-st']) if (map.getLayer(id)) map.removeLayer(id);
   if (map.getSource(r.src)) map.removeSource(r.src);
   const i = routes.indexOf(r); if (i >= 0) routes.splice(i, 1);
   return i;
