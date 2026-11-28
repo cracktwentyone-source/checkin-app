@@ -151,6 +151,12 @@
   .lbl.sel { font-size:15px; font-weight:800; color:#7a4a00; z-index:2; }
   #map.nolabels .lbl { display:none; }
   #map.nolabels .lbl.sel { display:block; }
+  /* 「今のまとまり」(一覧の見出しと同じ group_name)で出すとき */
+  .lbl.grp { font-size:13px; font-weight:700; color:#2f3d52; }
+  #map.grpmode .lbl:not(.grp):not(.sel) { display:none; }
+  #map:not(.grpmode) .lbl.grp { display:none; }
+  #layerPanel .lmode { display:flex; gap:12px; padding:2px 0 6px 26px; font-size:12px; color:var(--sub); }
+  #layerPanel .lmode label { padding:0; display:flex; align-items:center; gap:4px; }
   #fabNorth svg { transition:transform .1s linear; }
 
   /* ---- 軌跡タブ ---- */
@@ -244,6 +250,7 @@
   <div id="baseList"></div>
   <h3 class="sep">表示するもの</h3>
   <label><input type="checkbox" id="optLabels"> 町村名</label>
+  <div class="lmode"><label><input type="radio" name="lmode" value="unit"> 1920年の町村</label><label><input type="radio" name="lmode" value="group"> 見出し</label></div>
   <label><input type="checkbox" id="optAreas"> 町村の範囲</label>
 </div>
 <input id="fGpx" type="file" accept=".gpx,application/gpx+xml,text/xml" multiple>
@@ -638,6 +645,7 @@ async function addRoute(gj, label, file, opt = {}) {
              disp: str(P.label) ? str(P.gun_name) + str(P.label) : str(P.name) || String(P.match_id),
              yomi: str(P.label_yomi), short: str(P.label) || str(P.name) || String(P.match_id),
              grp: [str(P.pref), str(P.group_name)].filter(Boolean).join(' '),
+             gname: str(P.group_name),
              len: +P.len_m || 0, th: +P.threshold_m || 500, polys, bbox: bboxOf(polys),
              seq: P.seq != null ? +P.seq : null, lon: c[0], lat: c[1],
              dupOnly: P.dup_only === true || P.dup_only === 'true',
@@ -1007,10 +1015,27 @@ function makeLabels(units, areaPolys) {
     const marker = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(pt).addTo(map);
     out[u.id] = { el, marker };
   }
+  // 見出しのまとまり(group_name。「上山市・上山／山形市・山形」のように2つにまたがる町村は両方に入れる)ごとに1つ。
+  // 置く場所は、まとまりの中でいちばん広い町村の中
+  const groups = new Map();
+  for (const u of units) for (const g of (u.gname || '').split('／').filter(Boolean)) {
+    const ps = areaPolys[u.id] || u.polys, b = bboxOf(ps), a = (b[2] - b[0]) * (b[3] - b[1]);
+    const cur = groups.get(g);
+    if (!cur || a > cur.a) groups.set(g, { ps, a });
+  }
+  for (const [g, v] of groups) {
+    const pt = labelPoint(v.ps); if (!pt) continue;
+    const el = document.createElement('div'); el.className = 'lbl grp'; el.textContent = g;
+    const marker = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(pt).addTo(map);
+    out['g:' + g] = { el, marker };
+  }
   return out;
 }
 const LABEL_MINZOOM = 10;   // これより引いた地図では名前を出さない(選んだ町村だけは出す)
-function updateLabels() { $('map').classList.toggle('nolabels', !app.showLabels || map.getZoom() < LABEL_MINZOOM); }
+function updateLabels() {
+  $('map').classList.toggle('nolabels', !app.showLabels || map.getZoom() < LABEL_MINZOOM);
+  $('map').classList.toggle('grpmode', app.labelMode === 'group');
+}
 map.on('zoom', updateLabels); map.on('load', updateLabels);
 
 // ---------- 町村を選んで地図で目立たせる(1つだけ) ----------
@@ -1560,8 +1585,14 @@ function setBase(id) {
   app.base = id; saveApp();
   for (const b of BASES) if (map.getLayer('base-' + b.id)) map.setLayoutProperty('base-' + b.id, 'visibility', b.id === id ? 'visible' : 'none');
 }
-$('fabLayer').addEventListener('click', e => { e.stopPropagation(); renderBases(); $('optLabels').checked = app.showLabels; $('optAreas').checked = app.showAreas; $('layerPanel').hidden = !$('layerPanel').hidden; });
+$('fabLayer').addEventListener('click', e => { e.stopPropagation(); renderBases(); $('optLabels').checked = app.showLabels; document.querySelectorAll('input[name=lmode]').forEach(x => x.checked = x.value === (app.labelMode || 'unit')); $('optAreas').checked = app.showAreas; $('layerPanel').hidden = !$('layerPanel').hidden; });
 $('optLabels').addEventListener('change', e => { app.showLabels = e.target.checked; saveApp(); updateLabels(); });
+document.querySelectorAll('input[name=lmode]').forEach(x => x.addEventListener('change', e => {
+  if (!e.target.checked) return;
+  app.labelMode = e.target.value; saveApp();
+  if (!app.showLabels) { app.showLabels = true; $('optLabels').checked = true; }
+  updateLabels();
+}));
 $('optAreas').addEventListener('change', e => { app.showAreas = e.target.checked; saveApp(); applyAreas(); });
 // 町村の範囲(塗りと境界線)の表示。選んだ町村の黄色はオフでも出す
 function areaOpacity() {
